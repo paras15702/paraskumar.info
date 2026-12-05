@@ -37,7 +37,7 @@ export const Experience = () => {
                         <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 transition-all">
                             <div className="flex flex-col md:flex-row md:items-start md:justify-between">
                                 <div>
-                                    <h3 className="text-xl font-bold">Full-Stack Software Engineer</h3>
+                                    <h3 className="text-xl font-bold">Full-Stack Software Engineer Intern</h3>
                                     <p className="text-gray-300">Leechy</p>
                                 </div>
                                 <div className="text-gray-400 mt-2 md:mt-0 md:text-right">
