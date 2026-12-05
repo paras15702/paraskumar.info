@@ -25,9 +25,9 @@ export const Experience = () => {
                                 </div>
                             </div>
                             <ul className="list-disc list-inside text-gray-300 space-y-2 mt-4">
-                                <li>Independently designed and built a multi-agent recommendation system using Strands Agents and Amazon Bedrock AgentCore, reducing the time new users needed to get started from 50–60 minutes to 8–10 minutes.</li>
+                                <li>Designed and independently built a multi-agent recommendation system using Strands Agents and Amazon Bedrock AgentCore, reducing the time new users needed to get started from 50–60 minutes to 8–10 minutes.</li>
                                 <li>Adapted an internal evaluation framework to assess agent decisions at each step and compare workflow behavior across scenarios and repeated runs.</li>
-                                <li>Designed and implemented guardrails to enforce workflow rules across the multi-agent system.</li>
+                                <li>Added guardrails to ensure agent decisions followed the rules of the multi-agent recommendation workflow.</li>
                                 <li>Migrated the data filtering pipeline to PySpark on Amazon EMR Serverless, replacing custom sharding with Spark partitioning and preserving existing filter logic through a Python UDF. Validated the migration by filtering a 35 GB dataset in about 10 minutes, a workload that previously failed with an out-of-memory error.</li>
                                 <li>Added an integration test for an EMR container image and updated the shared test runner. Identified an SDK defect and filed a ticket documenting the observed behavior and reproduction steps, helping the team verify and fix the issue.</li>
                                 <li>Reviewed teammates' code, addressed review feedback on my own changes, and participated in daily Agile standups.</li>
