@@ -39,7 +39,7 @@ export const Contact = () => {
                     <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center"> Get In Touch</h2>
 
                     <div className="text-center mb-8">
-                        <p className="text-gray-300 mb-4">I'm currently seeking a Summer 2026 internship role in Software Engineering.</p>
+                        <p className="text-gray-300 mb-4">I'm currently seeking full-time Software Engineering roles starting after my Dec 2026 graduation.</p>
                         <div className="space-y-2 text-gray-400">
                             <p>📍 Los Angeles, CA</p>
                             <p>📧 <a href="mailto:pnpancha@usc.edu" className="text-blue-400 hover:text-blue-300 transition-colors">pnpancha@usc.edu</a></p>

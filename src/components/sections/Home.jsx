@@ -19,9 +19,10 @@ export const Home = () => {
                     </h1>
 
                     <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
-                        A results-oriented Software Engineer and Master's student in Computer Science at USC,
-                        specializing in AI with experience building multi-agent systems for workflow automation
-                        and full-stack LLM/RAG applications. Proficient in scalable backend development and CI/CD pipelines on AWS.
+                        A results-oriented Software Engineer and Master's student in Computer Science at USC.
+                        Former SDE Intern at AWS, where I built multi-agent systems with Strands Agents and Amazon Bedrock AgentCore
+                        and scaled data pipelines with PySpark on EMR Serverless. Experienced in full-stack LLM/RAG applications,
+                        scalable backend development, and CI/CD pipelines on AWS.
                     </p>
 
                     <div className="flex justify-center space-x-4">

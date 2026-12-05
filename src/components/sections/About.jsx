@@ -2,13 +2,13 @@ import { RevealOnScroll } from "../RevealOnScroll"
 
 export const About = () => {
 
-    const frontEndSkills = ["React.js", "Next.js", "HTML/CSS", "JavaScript", "TypeScript"]
+    const frontEndSkills = ["React.js", "Next.js", "Vue.js", "Angular.js", "Streamlit", "HTML/CSS", "JavaScript", "TypeScript"]
 
-    const backEndSkills = ["Node.js", "Python", "FastAPI", "Flask", "Django", "Express.js"]
+    const backEndSkills = ["Node.js", "Python", "Java", "C++", "FastAPI", "Flask", "Django", "Express.js", "REST APIs", "Supabase", "PostgreSQL", "MongoDB", "MySQL"]
 
-    const aiSkills = ["LLMs", "CrewAI", "LangChain", "OpenAI GPT-4", "Gemini", "PyTorch", "TensorFlow", "RAG"]
+    const aiSkills = ["LLMs", "Strands Agents", "Amazon Bedrock AgentCore", "CrewAI", "LangChain", "OpenAI GPT-4", "Gemini", "HuggingFace", "FAISS", "PyTorch", "TensorFlow", "RAG"]
 
-    const devOpsSkills = ["Docker", "Kubernetes", "AWS", "GCP", "GitHub Actions", "CI/CD", "Jenkins", "Terraform"]
+    const devOpsSkills = ["Docker", "Kubernetes", "AWS", "Amazon EMR Serverless", "PySpark", "GCP", "GitHub Actions", "CI/CD", "Jenkins", "Terraform", "Linux"]
 
     return (
         <section id="about" className="min-h-screen items-center
@@ -104,19 +104,19 @@ export const About = () => {
                                     <strong> Master of Science in Computer Science </strong> - University of Southern California (Jan 2025 - Dec 2026)
                                 </li>
                                 <li>
-                                    <strong> GPA: 3.54/4.0 </strong>
+                                    <strong> GPA: 3.67/4.0 </strong>
                                 </li>
                                 <li>
-                                    Relevant Coursework: Machine Learning, Natural Language Processing, Analysis of Algorithms
+                                    Relevant Coursework: Database Systems, Machine Learning for Data Science, Analysis of Algorithms
                                 </li>
                                 <li className="mt-3">
-                                    <strong> Bachelor of Technology in Computer Engineering (Honors in AI and ML) </strong> - VESIT (Aug 2020 - Jun 2024)
+                                    <strong> Bachelor of Engineering in Computer Engineering (Honors in AI/ML) </strong> - VESIT (Aug 2020 - Jun 2024)
                                 </li>
                                 <li>
                                     <strong> CGPA: 9.2/10 </strong>
                                 </li>
                                 <li>
-                                    Relevant Coursework: Natural Language Processing, Data Structures & Algorithms, Operating Systems.
+                                    Relevant Coursework: Data Structures, Object-Oriented Programming, Operating Systems, Computer Networks
                                 </li>
                             </ul>
 
@@ -138,7 +138,7 @@ export const About = () => {
                                 🎯 Current Focus
                             </h3>
                             <div className="space-y-2 text-gray-300">
-                                <p>Seeking a <strong>Summer 2026 internship role in AI Software Engineering</strong></p>
+                                <p>Seeking <strong>full-time Software Engineering roles</strong> starting after my Dec 2026 graduation</p>
                                 <p>Specializing in multi-agent systems, LLM integration, and scalable AI applications</p>
                             </div>
 

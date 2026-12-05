@@ -16,7 +16,7 @@ export const Projects = () => {
                         <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 
                     hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all">
                             <h3 className="text-xl font-bold mb-2">CrewAI Job Insights Platform</h3>
-                            <p className="text-gray-400 mb-4">Multi-agent AI system using CrewAI and GPT-4 that automates market research through task planning and execution orchestration, reducing manual analysis by 90%.</p>
+                            <p className="text-gray-400 mb-4">Multi-agent AI workflow using CrewAI, GPT-4 Turbo, and web scraping that automates company and role research, reducing manual analysis effort by 90%. Asynchronous FastAPI backend with background tasks and REST polling keeps the Next.js frontend responsive.</p>
                             <div className="flex flex-wrap gap-2 mb-4">
                                 {["CrewAI", "GPT-4", "FastAPI", "Next.js", "Python"].map((tech, key) => (
                                     <span key={key} className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20
@@ -116,7 +116,7 @@ export const Projects = () => {
                         <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 
                     hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all">
                             <h3 className="text-xl font-bold mb-2">Artsy Explorer: Full-Stack & CI/CD</h3>
-                            <p className="text-gray-400 mb-4">MERN stack application with complete CI/CD pipeline using GitHub Actions for testing, containerization with Docker, and deployment to AWS EC2.</p>
+                            <p className="text-gray-400 mb-4">Modular MERN application with React (TypeScript), REST APIs, and JWT authentication, plus an automated CI/CD pipeline using GitHub Actions, Docker, Docker Hub, and AWS EC2 for testing, containerization, and deployment.</p>
                             <div className="flex flex-wrap gap-2 mb-4">
                                 {["React", "Node.js", "MongoDB", "Docker", "AWS", "GitHub Actions"].map((tech, key) => (
                                     <span key={key} className="bg-orange-500/10 text-orange-500 py-1 px-3 rounded-full text-sm hover:bg-orange-500/20
