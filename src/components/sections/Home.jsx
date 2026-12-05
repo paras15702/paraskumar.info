@@ -20,8 +20,8 @@ export const Home = () => {
 
                     <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
                         A results-oriented Software Engineer and Master's student in Computer Science at USC.
-                        Former SDE Intern at AWS, where I built multi-agent systems with Strands Agents and Amazon Bedrock AgentCore
-                        and scaled data pipelines with PySpark on EMR Serverless. Experienced in full-stack LLM/RAG applications,
+                        Former SDE Intern at AWS, where I built multi-agent system leveraging Amazon Bedrock AgentCore.
+                        Experienced in full-stack LLM/RAG applications,
                         scalable backend development, and CI/CD pipelines on AWS.
                     </p>
 
